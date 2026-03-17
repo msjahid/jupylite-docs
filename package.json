@@ -1,0 +1,24 @@
+{
+  "name": "jupylite-website",
+  "version": "1.0.0",
+  "description": "JupyLite documentation website — a beautiful Jupyter Notebook viewer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["jupyter", "notebook", "ipynb", "viewer", "electron"],
+  "author": {
+    "name": "Jahid Hasan",
+    "email": "ms_jahid@yahoo.com",
+    "url": "https://msjahid.me"
+  },
+  "homepage": "https://jupylite.msjahid.me",
+  "license": "MIT"
+}
